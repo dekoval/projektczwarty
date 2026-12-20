@@ -11,6 +11,6 @@ private:
 public:
 	Decimal obliczSume();
 	bool wybierzTermin(DateTime t);
-	bool potwierdz;
+	bool potwierdz();
 	void oznaczJakoOplacone();
 };
