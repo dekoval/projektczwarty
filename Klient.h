@@ -3,7 +3,6 @@
 #include "Zamowienie.h"
 #include "template.h"
 #include <string>
-#include <datetimeapi.h>
 class Klient {
 private:
 	int id;

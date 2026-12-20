@@ -2,6 +2,6 @@
 #include <iostream>
 
 bool Skladniki::czyOpcjonalny() {
-    std::cout << Skladniki::czyOpcjonalny;
+    std::cout << "[Skladniki::czyOpcjonalny]\n";
     return false;
 }

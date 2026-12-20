@@ -2,10 +2,10 @@
 #include <iostream>
 
 void Klient::dodajAdres(AdresDostawy) {
-    std::cout << Klient::dodajAdres;
+    std::cout << "[Klient::dodajAdres]\n";
 }
 
 Zamowienie Klient::zlozZamowienie(AdresDostawy, DateTime&) {
-    std::cout << Klient::zlozZamowienie;
+    std::cout << "[Klient::zlozZamowienie]\n";
     return Zamowienie();
 }
