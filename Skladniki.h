@@ -9,5 +9,5 @@ private:
 	bool opcjonalny;
 	Decimal cenaDodatku;
 public:
-	bool czyOpcjonalny;
+	bool czyOpcjonalny();
 };
